@@ -1,3 +1,8 @@
+> **🔖 Reference Fork (Archived)**  
+> Historical 2019 fork of an Azure Kubernetes Service (AKS) workshop repository kept as reference. Not original code.
+
+---
+
 [![Build Status](https://dev.azure.com/appdev-gbb/kubernetes-hackfest/_apis/build/status/dstrebel.kubernetes-hackfest)](https://dev.azure.com/appdev-gbb/kubernetes-hackfest/_build/latest?definitionId=2)
 
 ## Prerequisites 
